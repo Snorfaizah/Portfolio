@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get in Touch</title><link rel="stylesheet" href="/style/style.css"></head>
+<body>
+<div class="container">
+  <header class="header hidden-animation"><img src="/style/image/profile.jpg" class="profile-pic" alt="profile"><div class="title"><h1>Get in Touch</h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="resume.html">Resume</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="skill.html">Skills & Achievements</a>
+      <a class="active" href="contact.html">Get in Touch</a>
+    </nav>
+  </div></header>
+  <main class="card hidden-animation">
+    <h2 class="section-title">Contact Form</h2>
+    <form id="contactForm">
+      <div class="form-row">
+        <input type="text" name="name" placeholder="Your name *" required>
+      </div>
+      <div class="form-row">
+        <input type="email" name="email" placeholder="Your email *" required>
+      </div>
+      <div class="form-row">
+        <input type="phone" name="phone" placeholder="Phone Number *" required>
+      </div>
+       <div class="form-row">
+        <input type="Text" name="company" placeholder="Organisation / Company *" required>
+      </div>
+      <div class="form-row">
+        <label for="industry">Industry Field</label>
+        <select name="industry" id="industry">
+          <option value=""></option>
+          <option value="Creative & Design">Creative & Design</option>
+          <option value="Entertainment">Entertainment</option>
+          <option value="Finance">Finance</option>
+          <option value="Education">Education</option>
+          <option value="Hospitality Industry">Hospitality Industry</option>
+          <option value="Agriculture">Agriculture</option>
+          <option value="Healthcare">Healthcare</option>
+          <option value="Mass Media">Mass Media</option>
+          <option value="Information Technology">Information Technology</option>
+          <option value="Manufacturing">Manufacturing</option>
+        </select>
+      </div>
+       <div class="form-row">
+          <label for="interest">Area Of Interest</label>
+          <div class="flex-align-center" >
+            <input type="checkbox" id="interest1" name="interest" value="Job Opportunity" style="margin-bottom:0px;" >
+            <label class="no-break-text" for="interest1">&nbsp;Job Opportunity</label>&nbsp;&nbsp;
+            <input type="checkbox" id="interest2" name="interest" value="Project collaboration" style="margin-bottom:0px;" >
+            <label class="no-break-text" for="interest2">&nbsp;Project collaboration</label>&nbsp;&nbsp;
+            <input type="checkbox" id="interest3" name="interest" value="Networking / Mentorship" style="margin-bottom:0px;" >
+            <label class="no-break-text" for="interest3">&nbsp;Networking / Mentorship</label>
+          </div>
+        </div> <br>
+
+      <div class="form-row">
+        <input type="text" name="subject" placeholder="Subject">
+      </div>
+      
+      <div class="form-row">
+        <textarea name="message" rows="6" placeholder="Message *" required></textarea>
+      </div>
+      <div>
+        <button class="btn" type="submit">Submit</button>
+      </div>
+    </form>
+    <div id="formOutput" style="margin-top:12px"></div>
+  </main>
+  <footer class="footer">© 2025 Siti Norfaizah Ain Binti Mohd Sakri</footer>
+</div>
+<script src="/js/script.js"></script>
+</body></html>

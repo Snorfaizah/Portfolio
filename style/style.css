@@ -20,8 +20,6 @@ body{
   background:none;
   color:#222;
   margin:0;
-  -webkit-font-smoothing:antialiased;
-  -moz-osx-font-smoothing:grayscale;
 }
 .container{
     max-width:var(--max-width);
@@ -269,7 +267,7 @@ a.external:hover{
 
 .for-display-sect{
   border:1px solid #a27e00;
-  background:lineear-gradient(180deg, #fffdf8, #fff6e5);
+  background-color:lineear-gradient(180deg, #fffdf8, #fff6e5);
   line-height: 1.6;
   padding: 20px;
   box-shadow: 0 6px 16px rgba(0,0,0,0.05);

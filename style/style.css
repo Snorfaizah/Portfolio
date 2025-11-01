@@ -1,19 +1,23 @@
 /* styles.css - warm professional theme */
 :root{
   --main-title:#a27e00;
-  --bg:#f4f2f0;
-  --card:#ffffff;
+  --bg:#f8f8f8ad;
+  --card:#f8f8f8ad;
   --accent:#a27e00;
   --muted:#6b6b6b;
-  --accent-2:#ded7948a;
+  --accent-2:#d6b5426e;
   --max-width:1000px;
   --radius:12px;
   --font-sans: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 *{box-sizing:border-box}
+html{
+background-image: url(/style/image/mainBg.jpg);
+
+}
 body{
   font-family:var(--font-sans);
-  background:var(--bg);
+  background:none;
   color:#222;
   margin:0;
   -webkit-font-smoothing:antialiased;
@@ -29,7 +33,7 @@ body{
     gap:20px;
     align-items:center;
     padding:18px;
-    background:linear-gradient(358deg,var(--card),var(--accent-2));
+    background:linear-gradient(190deg, var(--card), #c4a5756b);
     border-radius:var(--radius);
     box-shadow:0 6px 18px rgba(0,0,0,0.06);
 }
@@ -166,7 +170,7 @@ body{
  .project{
     border-radius:10px;
     overflow:hidden;
-    background:linear-gradient(180deg, #fff,#fbfaf9);
+    background:linear-gradient(10deg, #b1942f2b, #fbfaf9);
     padding:12px
 }
  .form-row{
